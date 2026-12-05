@@ -1,28 +1,31 @@
 # Hi, I'm Farouk 👋
 
-## 🧑‍💻 About Me
+## 🧑‍💻 About me
 
-- Machine Learning Engineer with 2+ years of experience taking AI/ML solutions from research to production at scale.
-- Active contributor to popular open-source projects.
-- Active developer of open-source, open-weights AI models.
+- AI/ML Engineer with 2+ years of experience taking AI solutions from research to production at scale.
+- Active contributor to popular OSS projects.
+- Active developer of open models.
 - Inventor of 3 pending U.S. patent applications in NLP.
-- EPFL MSc graduate in Data Science (top of cohort).
+- EPFL MSc graduate in Data Science, top of cohort.
 
-## 🤝 Contributed
+## 🤖 Open AI Model Developer
 
+Developed frontier models for code retrieval and search:
+- [denserepr-code-48M-EN-v1.1-matryoshka](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1.1-matryoshka)
+- [denserepr-code-48M-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1)
+- [denserepr-code-48M-pretrain-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-pretrain-EN-v1)
+
+## 🤝 AI/ML OSS Contributor
+
+Contributed to:
 - Hugging Face: [sentence-transformers](https://github.com/huggingface/sentence-transformers)
 - LangChain: [langchain-aws](https://github.com/langchain-ai/langchain-aws)
 - Redis: [agent-memory-server](https://github.com/redis/agent-memory-server)
 
-## 🧠 Open-weight Models
+## 🛠️ AI/ML OSS Maintainer
 
-### Embedding Models 
-- [denserepr-code-48M-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1) (fine-tuned, frontier embedding model for code information)
-- [denserepr-code-48M-pretrain-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-pretrain-EN-v1) (pretrained, frontier dense embedding model for code information)
-
-## 🛠️ Maintaining
-
-- [OpenDataSci](https://pypi.org/project/open-data-sci/) (claude-code-style CLI tool for DS/ML)
+Maintaining:
+- OpenDataSci (https://pypi.org/project/open-data-sci/)
 
 ## 📫 Let's Connect!
 

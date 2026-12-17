@@ -11,6 +11,7 @@
 ## 🤖 Open AI Model Developer
 
 Developed frontier models for code retrieval and search:
+- [denserepr-code-48M-EN-v1.2-matryoshka](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1.2-matryoshka)
 - [denserepr-code-48M-EN-v1.1-matryoshka](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1.1-matryoshka)
 - [denserepr-code-48M-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-EN-v1)
 - [denserepr-code-48M-pretrain-EN-v1](https://huggingface.co/f4roukb/denserepr-code-48M-pretrain-EN-v1)
